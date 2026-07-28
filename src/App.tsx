@@ -313,16 +313,28 @@ function Hero() {
               </div>
               {/* Floating chips */}
               <div
+                className="absolute -top-4 -left-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
+                style={{ animationDelay: '1s', color: '#c9a02a' }}
+              >
+                Telecom
+              </div>  
+              <div
                 className="absolute -top-4 -right-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
                 style={{ animationDelay: '1s', color: '#c9a02a' }}
               >
-                AI-Powered
+                IT Services
+              </div>
+              <div
+                className="absolute -bottom-4 -right-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
+                style={{ animationDelay: '2s', color: '#c9a02a' }}
+              >
+                Artificial Intelligence
               </div>
               <div
                 className="absolute -bottom-4 -left-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
                 style={{ animationDelay: '2s', color: '#c9a02a' }}
               >
-                End-to-End
+                Manpower Solution
               </div>
             </div>
           </div>
@@ -873,12 +885,19 @@ const TECH_STACKS = [
   { label: 'Cisco', category: 'Telecom' },
   { label: 'Nokia', category: 'Telecom' },
   { label: 'Ericsson', category: 'Telecom' },
-  { label: 'PostgreSQL', category: 'Data' },
-  { label: 'MongoDB', category: 'Data' },
+  { label: 'Ceragon IP20C', category: 'Telecom' },
+  { label: '4G & 5G', category: 'Telecom' },
   { label: 'Terraform', category: 'DevOps' },
-  { label: 'OpenAI', category: 'AI/ML' },
+  { label: 'Staffing', category: 'Manpower' },
+  { label: 'Recruitment', category: 'Manpower' },
+  { label: 'Engineers', category: 'Manpower' },
+  { label: 'Workforce', category: 'Manpower' },
+  { label: 'Laptops', category: 'Rental' },
+  { label: 'Servers', category: 'Rental' },
+  { label: 'IT Assets', category: 'Rental' },
+  { label: 'Telecom Tools', category: 'Rental' },
+  
 ]
-
 function Technologies() {
   const { ref, visible } = useIntersection()
   const [active, setActive] = useState<string | null>(null)
@@ -1065,7 +1084,7 @@ function Contact() {
               {
                 icon: Mail,
                 title: 'Direct Access',
-                lines: ['zenalphatech@gmail.com', 'ceo@zenalpha.in'],
+                lines: ['zenalphatech@gmail.com', 'info@zenalpha.in'],
               },
               {
                 icon: Phone,
