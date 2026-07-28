@@ -1,0 +1,11 @@
+{
+  "title": "Zenalpha Technologies",
+  "description": "Create a stunning, responsive corporate website that showcases your brand, services, and expertise with a modern design and seamless user experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
