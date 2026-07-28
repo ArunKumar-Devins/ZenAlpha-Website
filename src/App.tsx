@@ -328,13 +328,13 @@ function Hero() {
                 className="absolute -bottom-4 -right-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
                 style={{ animationDelay: '2s', color: '#c9a02a' }}
               >
-                Artificial Intelligence
+                AI 
               </div>
               <div
                 className="absolute -bottom-4 -left-4 glass-light rounded-xl px-3 py-2 text-xs font-mono animate-float"
                 style={{ animationDelay: '2s', color: '#c9a02a' }}
               >
-                Manpower Solution
+                Manpower
               </div>
             </div>
           </div>
